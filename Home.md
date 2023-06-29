@@ -6,7 +6,7 @@
 
 * [Database Schema](https://github.com/gisales92/fest-conxtn/wiki/Database-Schema)
 
-* [Front End Routes](https://github.com/gisales92/fest-conxtn/wiki/Front-End-Routes)
+* [Front End Routes](https://github.com/selina350/SelinaAirBnB/wiki/Front-End-Routes)
 
 * [MVP's](https://github.com/gisales92/fest-conxtn/wiki/MVP's)
 
