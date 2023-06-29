@@ -4,7 +4,7 @@
 
 * [Backend API Documentation](https://github.com/selina350/SelinaAirBnB/wiki/Backend-API-Documentation)
 
-* [Database Schema](https://github.com/gisales92/fest-conxtn/wiki/Database-Schema)
+* [Database Schema](https://github.com/selina350/SelinaAirBnB/wiki/Database-Schema)
 
 * [Front End Routes](https://github.com/selina350/SelinaAirBnB/wiki/Front-End-Routes)
 
