@@ -8,7 +8,7 @@
 
 * [Front End Routes](https://github.com/selina350/SelinaAirBnB/wiki/Front-End-Routes)
 
-* [MVP's](https://github.com/gisales92/fest-conxtn/wiki/MVP's)
+* [MVP's](https://github.com/selina350/SelinaAirBnB/wiki/MVP's)
 
 * [State Shape](https://github.com/gisales92/fest-conxtn/wiki/State-Shape)
 
