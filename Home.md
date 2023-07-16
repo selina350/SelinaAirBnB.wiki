@@ -14,4 +14,4 @@
 
 * [User Stories](https://github.com/gisales92/fest-conxtn/wiki/User-Stories)
 
-* [Wire Frames](https://fest-conxtn.herokuapp.com/)
+* [Wire Frames](https://github.com/selina350/SelinaAirBnB/wiki/Wireframe)
